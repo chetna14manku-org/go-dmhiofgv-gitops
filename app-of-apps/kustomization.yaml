@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:         
+  tssc/gitops: go-dmhiofgv 
+  janus-idp.io/tekton: go-dmhiofgv
+  backstage.io/kubernetes-id: go-dmhiofgv
+  backstage.io/kubernetes-namespace: tssc-app 
+  app.kubernetes.io/part-of: go-dmhiofgv
+resources:
+  - application-dev.yaml
+  - application-stage.yaml
+  - application-prod.yaml
